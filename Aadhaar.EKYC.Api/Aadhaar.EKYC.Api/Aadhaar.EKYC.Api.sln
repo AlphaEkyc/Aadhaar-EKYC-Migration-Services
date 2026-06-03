@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aadhaar.EKYC.ApiService", "Aadhaar.EKYC.ApiService\Aadhaar.EKYC.ApiService.csproj", "{04995BAD-B899-4316-8D17-22B0935E3892}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aadhaar.EKYC.Application", "Aadhaar.EKYC.Application\Aadhaar.EKYC.Application.csproj", "{CE9F24E4-1CD2-487F-9C07-94489916E011}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aadhaar.EKYC.Domain", "Aadhaar.EKYC.Domain\Aadhaar.EKYC.Domain.csproj", "{B465E95E-2DF6-4E76-9814-A061DAB2800C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aadhaar.EKYC.Infrastructure", "Aadhaar.EKYC.Infrastructure\Aadhaar.EKYC.Infrastructure.csproj", "{F81EBF3E-E8F6-445A-833C-BF9A5C6ABD94}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{DB80A429-2DFA-4896-AC13-785D60628BC5}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04995BAD-B899-4316-8D17-22B0935E3892}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04995BAD-B899-4316-8D17-22B0935E3892}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04995BAD-B899-4316-8D17-22B0935E3892}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04995BAD-B899-4316-8D17-22B0935E3892}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE9F24E4-1CD2-487F-9C07-94489916E011}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE9F24E4-1CD2-487F-9C07-94489916E011}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE9F24E4-1CD2-487F-9C07-94489916E011}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE9F24E4-1CD2-487F-9C07-94489916E011}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B465E95E-2DF6-4E76-9814-A061DAB2800C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B465E95E-2DF6-4E76-9814-A061DAB2800C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B465E95E-2DF6-4E76-9814-A061DAB2800C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B465E95E-2DF6-4E76-9814-A061DAB2800C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F81EBF3E-E8F6-445A-833C-BF9A5C6ABD94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F81EBF3E-E8F6-445A-833C-BF9A5C6ABD94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F81EBF3E-E8F6-445A-833C-BF9A5C6ABD94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F81EBF3E-E8F6-445A-833C-BF9A5C6ABD94}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E87F2DF2-6BB6-4D1D-A6CA-2E7D823698AA}
+	EndGlobalSection
+EndGlobal

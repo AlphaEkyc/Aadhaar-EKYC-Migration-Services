@@ -1,0 +1,6 @@
+@Aadhaar.EKYC.Api_HostAddress = http://localhost:5153
+
+GET {{Aadhaar.EKYC.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
